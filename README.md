@@ -1,14 +1,14 @@
 # DeveloperPortfolio
 
-Beginner Developer Ecosystem Portfolio demonstrating Linux system documentation, Bash automation scripts, Python API integration with Git workflow, and career/learning roadmap.
+Beginner Developer Ecosystem Portfolio demonstrating Linux system documentation, Bash automation scripts, Git/GitHub workflow with REST API interaction, and a personal developer portfolio with GitHub Pages.
 
-## Directory Structure
-- `Linux/` — System profile and Linux command outputs (Q1 — CO1)
-- `ShellScripts/` — Bash automation scripts (Q2 — CO2)
-- `API/` — Python API script and JSON response (Q3 — CO3)
-- `Portfolio/` — Resume PDF, learning roadmap, and LinkedIn profile screenshot (Q4 — CO4)
-- `Screenshots/` — Supporting screenshots for all sections
+## Repository Sections
+- `Linux/` — System hardware profile, binary conversion, and Linux command outputs (Q1 — CO1)
+- `ShellScripts/` — `sysinfo.sh` and `backup.sh` automation scripts with outputs (Q2 — CO2)
+- `API/` — GitHub & JSONPlaceholder API responses and summary documentation (Q3 — CO3)
+- `Portfolio/` — Resume PDF, semester-wise learning roadmap, and profile screenshots (Q4 — CO4)
+- `Screenshots/` — Supporting screenshots for evaluation
 
-## How to Run
-- Bash scripts: `chmod +x ShellScripts/*.sh` and run `./ShellScripts/sys_health.sh`
-- Python API script: `python3 API/fetch_data.py`
+## Links
+- GitHub Profile: https://github.com/vandanak8336-bot
+- LinkedIn Profile: https://www.linkedin.com/
