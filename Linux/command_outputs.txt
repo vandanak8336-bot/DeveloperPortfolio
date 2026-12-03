@@ -1,0 +1,17 @@
+=== whoami ===
+user
+=== pwd ===
+/c/Users/user/Desktop/DeveloperPortfolio
+=== ls -la ===
+total 13
+drwxr-xr-x 1 user 197121   0 Dec  3 18:22 ./
+drwxr-xr-x 1 user 197121   0 Dec  3 18:21 ../
+drwxr-xr-x 1 user 197121   0 Dec  3 18:22 .git/
+drwxr-xr-x 1 user 197121   0 Dec  3 18:22 API/
+drwxr-xr-x 1 user 197121   0 Dec  3 18:23 Linux/
+drwxr-xr-x 1 user 197121   0 Dec  3 18:22 Portfolio/
+-rw-r--r-- 1 user 197121 716 Dec  3 18:22 README.md
+drwxr-xr-x 1 user 197121   0 Dec  3 18:22 Screenshots/
+drwxr-xr-x 1 user 197121   0 Dec  3 18:22 ShellScripts/
+=== uname -a ===
+MINGW64_NT-10.0-19045 DESKTOP-UQ3EQ4N 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
