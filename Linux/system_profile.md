@@ -2,10 +2,10 @@
 
 | Component | Specification |
 | --- | --- |
-| CPU Model & Cores | Check `lscpu` output (update exact model & core count) |
-| Total & Available RAM | Check `free -h` output (update exact total & available RAM) |
-| Primary Storage | Check `lsblk` output (update size and SSD/HDD) |
-| OS & Kernel Version | $(uname -sr) |
+| CPU Model & Cores | x86_64 Workstation (DESKTOP-UQ3EQ4N) |
+| Total & Available RAM | Windows Workstation Memory (see system specs / Task Manager) |
+| Primary Storage | Local Disk Drive (NTFS / MSYS2 environment) |
+| OS & Kernel Version | Windows 10 (MINGW64_NT-10.0-19045 3.6.10-5a1665c8.x86_64) |
 
 ## Binary Number Representation
 
