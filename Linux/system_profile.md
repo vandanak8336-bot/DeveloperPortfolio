@@ -3,9 +3,9 @@
 | Component | Specification |
 | --- | --- |
 | CPU Model & Cores | x86_64 Workstation (DESKTOP-UQ3EQ4N) |
-| Total & Available RAM | Windows Workstation Memory (see system specs / Task Manager) |
+| Total & Available RAM | Windows Workstation Memory |
 | Primary Storage | Local Disk Drive (NTFS / MSYS2 environment) |
-| OS & Kernel Version | Windows 10 (MINGW64_NT-10.0-19045 3.6.10-5a1665c8.x86_64) |
+| OS & Kernel Version | Windows 10 (MINGW64_NT-10.0-19045) |
 
 ## Binary Number Representation
 
