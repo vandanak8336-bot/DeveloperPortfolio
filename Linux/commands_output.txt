@@ -1,0 +1,64 @@
+=== ls -la ~ ===
+total 5449
+drwxr-xr-x 1 user 197121       0 Dec  3 18:33 ./
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 ../
+drwxr-xr-x 1 user 197121       0 Oct 22 14:11 .antigravity-ide/
+-rw-r--r-- 1 user 197121   30399 Dec  3 18:33 .bash_history
+drwxr-xr-x 1 user 197121       0 Oct 22 14:14 .cache/
+drwxr-xr-x 1 user 197121       0 Dec  2 11:08 .copilot/
+drwxr-xr-x 1 user 197121       0 Oct 22 14:11 .gemini/
+-rw-r--r-- 1 user 197121      53 Nov 12 14:42 .git-for-windows-updater
+-rw-r--r-- 1 user 197121      89 Nov 18 13:09 .gitconfig
+-rw-r--r-- 1 user 197121      26 Nov 18 13:18 .lesshst
+-rw-r--r-- 1 user 197121     106 Oct 22 15:33 .netrc
+drwxr-xr-x 1 user 197121       0 Oct 22 14:54 .ssh/
+drwxr-xr-x 1 user 197121       0 Nov 19 18:06 .vscode/
+drwxr-xr-x 1 user 197121       0 Oct 13 22:11 .vscode-shared/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 3D Objects/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 AppData/
+lrwxrwxrwx 1 user 197121      29 Dec  7  2019 Application Data -> /c/Users/user/AppData/Roaming/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 Contacts/
+lrwxrwxrwx 1 user 197121      57 Dec  7  2019 Cookies -> /c/Users/user/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 user 197121       0 Dec  3 18:21 Desktop/
+drwxr-xr-x 1 user 197121       0 Nov 19 18:06 Documents/
+drwxr-xr-x 1 user 197121       0 Dec  3 17:20 Downloads/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 Favorites/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 Links/
+lrwxrwxrwx 1 user 197121      27 Dec  7  2019 Local Settings -> /c/Users/user/AppData/Local/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 Music/
+lrwxrwxrwx 1 user 197121      23 Dec  7  2019 My Documents -> /c/Users/user/Documents/
+-rw-r--r-- 1 user 197121 3407872 Nov 25 10:48 NTUSER.DAT
+-rw-r--r-- 1 user 197121   65536 Dec  7  2019 NTUSER.DAT{9ef061df-1904-11ea-a4a8-441ea1dab4cc}.TM.blf
+-rw-r--r-- 1 user 197121  524288 Dec  7  2019 NTUSER.DAT{9ef061df-1904-11ea-a4a8-441ea1dab4cc}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 user 197121  524288 Dec  7  2019 NTUSER.DAT{9ef061df-1904-11ea-a4a8-441ea1dab4cc}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 user 197121      65 Dec  7  2019 NetHood -> /c/Users/user/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 OneDrive/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 Pictures/
+drwxr-xr-x 1 user 197121       0 Nov 22 19:07 Postman/
+lrwxrwxrwx 1 user 197121      65 Dec  7  2019 PrintHood -> /c/Users/user/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+-rw-r--r-- 1 user 197121     880 Dec  3 11:23 README.md
+lrwxrwxrwx 1 user 197121      54 Dec  7  2019 Recent -> /c/Users/user/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 Saved Games/
+drwxr-xr-x 1 user 197121       0 Dec  7  2019 Searches/
+lrwxrwxrwx 1 user 197121      54 Dec  7  2019 SendTo -> /c/Users/user/AppData/Roaming/Microsoft/Windows/SendTo/
+lrwxrwxrwx 1 user 197121      58 Dec  7  2019 Start Menu -> /c/Users/user/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 user 197121      57 Dec  7  2019 Templates -> /c/Users/user/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 user 197121       0 Oct  5 14:06 Videos/
+drwxr-xr-x 1 user 197121       0 Oct 31 21:01 cse103_backups/
+drwxr-xr-x 1 user 197121       0 Nov 14 22:06 cse103_lab/
+drwxr-xr-x 1 user 197121       0 Dec  3 16:08 developer-portfolio/
+-rw-r--r-- 1 user 197121  913408 Dec  7  2019 ntuser.dat.LOG1
+-rw-r--r-- 1 user 197121   32768 Dec  7  2019 ntuser.dat.LOG2
+-rw-r--r-- 1 user 197121      20 Dec  7  2019 ntuser.ini
+=== ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      312     214     311      16588  pty0      197609 18:53:52 /usr/bin/head
+      213       1     213      15976  ?         197609 18:44:06 /usr/bin/mintty
+      214     213     214      12080  pty0      197609 18:44:06 /usr/bin/bash
+      311     214     311        472  pty0      197609 18:53:52 /usr/bin/ps
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  146G   63G   84G  43% /
+D:                     92G   96M   92G   1% /d
+E:                    466G  2.9G  463G   1% /e
+=== free -h ===
